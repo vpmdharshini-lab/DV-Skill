@@ -191,3 +191,34 @@ This project uses Python to analyze house sales data using Pandas, NumPy, Matplo
 ## Conclusion
 
 This project demonstrated the application of data analytics in the healthcare sector. The analysis provided valuable insights into patient care, hospital operations, and billing trends while improving my data visualization and analytical skills.
+
+## **Week 10 – King County House Prices: EDA**
+
+**Objective:** To analyze house sales data and understand how house size, grade, condition, age, renovation, waterfront and location affect house prices.
+
+**Dataset:** Cleaned King County house sales dataset containing 21,597 records and 29 columns.
+
+**Tech Stack:** Python, Pandas, NumPy, Matplotlib, Seaborn and Google Colab.
+
+**Project Description:**
+
+1. Load and inspect the house sales dataset.
+2. Analyze living area and house prices.
+3. Compare prices based on grade and condition.
+4. Calculate waterfront property price premium.
+5. Identify high-value houses based on location.
+6. Analyze property age and renovation effects.
+7. Create charts and correlation heatmaps.
+8. Identify high-value geographic clusters.
+9. Generate a real-estate investment summary.
+
+**Key Findings:**
+
+- Living area has a strong correlation with house price (0.70).
+- Higher-grade houses have higher prices.
+- Waterfront houses have approximately 212% price premium.
+- Renovated houses have higher average prices.
+- High-value properties are concentrated in certain locations.
+
+**Conclusion:**\
+This project helps understand the factors affecting house prices using Exploratory Data Analysis (EDA). It identifies important property features and high-value locations, supporting better real-estate investment decisions.
