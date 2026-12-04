@@ -272,3 +272,21 @@ Charts, graphs and summary statistics.
 
 ## Conclusion
 To understand automobile features, performance and pricing through data analysis.
+
+# Week 13 – Hotel Booking Analysis
+
+**Objective:** Analyze hotel bookings and cancellation patterns.
+
+**Dataset:** hotel_bookings.csv.zip
+
+**Tech Stack:** Python, Pandas, NumPy.
+
+**Process:**
+- Data cleaning and handling missing values.
+- Analyze booking cancellations.
+- Calculate stay duration and guests.
+- Detect outliers using IQR.
+
+**Output:** Booking statistics and cleaned dataset.
+
+**Conclusion:** Understand hotel booking trends and cancellation rates.
