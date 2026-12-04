@@ -1,8 +1,8 @@
-Week 10 – King County House Prices: Exploratory Data Analysis (EDA)
+# Week 10 – King County House Prices: Exploratory Data Analysis (EDA)
 A Jupyter/Google Colab notebook that performs an exploratory analysis of a cleaned King County (Washington) house sales dataset. It examines how living area, grade, condition, waterfront access, renovation, age, and location relate to sale price, and summarizes the results as a real-estate investment report.
 ---
 Table of Contents
-Objective
+## Objective
 Dataset
 Tech Stack
 Project Structure
