@@ -248,3 +248,27 @@ Cleaned dataset, summary statistics and automobile analysis.
 
 ## Conclusion
 This project helps understand automobile features, performance, mileage and pricing using Python data analysis.
+
+# Week 12 – Automobile Data Analysis
+
+## Objective
+To analyze automobile performance, fuel efficiency and pricing.
+
+## Dataset
+Automobile_data.csv
+
+## Tech Stack
+Python, Pandas, NumPy, Matplotlib, Seaborn.
+
+## Process
+- Horsepower vs Price analysis.
+- Engine Size vs MPG analysis.
+- Body Style and Fuel Type comparison.
+- Correlation heatmap.
+- Vehicle performance analysis.
+
+## Output
+Charts, graphs and summary statistics.
+
+## Conclusion
+To understand automobile features, performance and pricing through data analysis.
