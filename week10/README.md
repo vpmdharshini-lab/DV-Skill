@@ -13,7 +13,7 @@ Key Findings
 Limitations
 Possible Extensions
 ---
-Objective
+## Objective
 Load and understand a cleaned house sales dataset.
 Measure how strongly living area relates to price and flag unusual properties.
 Compare prices across property grade and condition.
@@ -21,7 +21,7 @@ Quantify the waterfront price premium.
 Identify geographic clusters of high-value properties.
 Combine several variables (age, renovation, bedrooms, bathrooms, price per sq ft) into an overall valuation view.
 ---
-Dataset
+## Dataset
 File: `cleaned_kc_house_data.csv`
 The notebook reads the file from Google Drive (`/content/drive/MyDrive/Colab Notebooks/`). The dataset is not included in this repository, so place your own copy at the path above or update the path in the notebook.
 Records: 21,597 sales
@@ -36,7 +36,7 @@ Location	`zipcode`, `lat`, `long`	Geographic position
 Time	`date`, `sale_year`, `sale_month`, `sale_quarter`	Sale timing
 Columns created in the notebook: `high_value` (top 10% of prices), `lat_cluster`, `long_cluster` (0.02° grid cells).
 ---
-Tech Stack
+## Tech Stack
 Python 3
 pandas – loading and aggregating tabular data
 NumPy – numerical operations
@@ -44,7 +44,7 @@ Matplotlib – plotting
 seaborn – box plots, regression plots, and heatmaps
 Google Colab (notebook environment, with Google Drive for file access)
 ---
-Project Structure
+## Project Structure
 ```
 .
 ├── Week_10.ipynb                 # Main analysis notebook
@@ -52,7 +52,7 @@ Project Structure
 └── README.md                     # Project documentation
 ```
 ---
-Setup and Usage
+## Setup and Usage
 Option 1: Google Colab (recommended)
 Upload `Week_10.ipynb` to Google Colab.
 Upload `cleaned_kc_house_data.csv` to `MyDrive/Colab Notebooks/` in your Google Drive.
@@ -68,7 +68,7 @@ Install the dependencies:
 ```bash
    pip install pandas numpy matplotlib seaborn jupyter
    ```
-Remove the `google.colab` import and the `drive.mount` cell, then change the file path:
+## Remove the `google.colab` import and the `drive.mount` cell, then change the file path:
 ```python
    df = pd.read_csv("cleaned_kc_house_data.csv")
    ```
@@ -110,7 +110,7 @@ Prints a report that collects the main metrics: correlations, best grade and con
 10. Insights and conclusion
 Ranks all numeric variables by correlation with price and prints the final conclusions.
 ---
-Output
+## Output
 Tabular previews, summary statistics, and grouped tables.
 A printed investment summary report.
 The key charts below.
@@ -125,7 +125,7 @@ The key charts below.
 5. Correlation Matrix
 <img width="1040" height="887" alt="image" src="https://github.com/user-attachments/assets/3f3b51f6-dd66-4adc-8365-0ac6a1197f25" />
 ---
-Key Findings
+## Key Findings
 Living area has the strongest numeric link to price (correlation 0.70), followed by grade (0.67), price per sq ft (0.56), and bathrooms (0.53).
 Grade has a strong effect: median price rises from $200,000 (grade 4) to $2,983,000 (grade 13), and the spread widens at higher grades.
 Condition is weaker and not strictly increasing (condition 3 has a slightly higher median than condition 4).
@@ -134,13 +134,13 @@ Property age has almost no relationship with price (−0.054), while renovated h
 High-value homes (top 10%, at or above $887,000) cluster geographically; the top grid cell is near latitude 47.62, longitude −122.24 with a median price of about $2.1M.
 Outliers: 705 properties are unusual by price per sq ft, and 678 are price outliers within their grade.
 ---
-Limitations
+## Limitations
 Results are observed associations, not causal effects.
 Some grade and condition groups are very small (grade 3 has one sale), so their statistics are unreliable.
 Grid clusters are approximate and depend on the chosen grid size.
 Most analyses look at one or two variables at a time and do not model interactions.
 ---
-Possible Extensions
+## Possible Extensions
 Fit a multivariable regression (for example on log-transformed price) to isolate each factor's effect.
 Try Random Forest or Gradient Boosting models for price prediction.
 Replace the grid method with K-Means or DBSCAN, or plot the results on an interactive map.
