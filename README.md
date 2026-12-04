@@ -222,3 +222,29 @@ This project demonstrated the application of data analytics in the healthcare se
 
 **Conclusion:**\
 This project helps understand the factors affecting house prices using Exploratory Data Analysis (EDA). It identifies important property features and high-value locations, supporting better real-estate investment decisions.
+
+# week 11 Automobile Data Cleaning and Analysis
+
+## Objective
+To clean and analyze automobile data using Python.
+
+## Dataset
+Automobile_data.csv
+
+## Tech Stack
+Python, Pandas, NumPy, Matplotlib, Seaborn.
+
+## Process
+1. Load and inspect the dataset.
+2. Handle missing values.
+3. Convert data types.
+4. Calculate power-to-weight ratio.
+5. Calculate combined MPG.
+6. Analyze body styles and engine locations.
+7. Remove data quality issues and save the cleaned dataset.
+
+## Output
+Cleaned dataset, summary statistics and automobile analysis.
+
+## Conclusion
+This project helps understand automobile features, performance, mileage and pricing using Python data analysis.
